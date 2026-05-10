@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Play Lucky Spin at EJ Casinos. Three-reel slot machine with realistic physics.">
+  <title>Play Slots | EJ Casinos</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/slot.css">
+
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div id="header-placeholder"></div>
+  <div id="credits-placeholder"></div>
+
+  <div id="auth-overlay" class="auth-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="auth-overlay-content">
+      <h2 id="auth-title">Login Required</h2>
+      <p>Please sign in to your account to play Lucky Spin.</p>
+      <a href="profile.html" class="btn-primary">Go to Login</a>
+    </div>
+  </div>
+
+  <main class="container page-slot">
+    <h1>Lucky Spin Machine</h1>
+
+    <div class="bet-controls">
+      <label for="bet-select">Bet per Spin</label>
+      <select id="bet-select" class="bet-select" aria-label="Select bet amount">
+        <option value="10" selected>10 Credits</option>
+        <option value="20">20 Credits</option>
+        <option value="50">50 Credits</option>
+        <option value="100">100 Credits</option>
+      </select>
+    </div>
+
+    <div class="slot-machine" role="img" aria-label="Three reel slot machine">
+      <div class="reel" id="reel1" aria-label="Reel 1">
+        <div class="reel-row reel-row-prev">❓</div>
+        <div class="reel-row reel-row-current">❓</div>
+        <div class="reel-row reel-row-next">❓</div>
+      </div>
+      <div class="reel" id="reel2" aria-label="Reel 2">
+        <div class="reel-row reel-row-prev">❓</div>
+        <div class="reel-row reel-row-current">❓</div>
+        <div class="reel-row reel-row-next">❓</div>
+      </div>
+      <div class="reel" id="reel3" aria-label="Reel 3">
+        <div class="reel-row reel-row-prev">❓</div>
+        <div class="reel-row reel-row-current">❓</div>
+        <div class="reel-row reel-row-next">❓</div>
+      </div>
+    </div>
+
+    <button id="spin-btn" class="btn-primary" type="button" aria-label="Spin the reels">SPIN</button>
+
+    <div id="result-msg" class="result-msg" aria-live="assertive" aria-atomic="true"></div>
+    <div id="not-enough-msg" class="not-enough-msg" role="alert">Not enough credits for this bet! Deposit more to
+      continue.</div>
+  </main>
+
+  <div id="contact-placeholder"></div>
+  <div id="footer-placeholder"></div>
+    
+
+  <script src="js/brand.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/slot.js"></script>
+</body>
+
+</html>

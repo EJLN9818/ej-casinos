@@ -1,0 +1,29 @@
+/* =========================================
+   Color System
+   =========================================
+*/
+
+:root {
+  /* Brand Colors */
+  --color-primary:       #7C3AED;   /* Purple */
+  --color-primary-hover: #6D28D9;   /* Purple dark */
+  --color-accent:        #D4AF37;   /* Gold */
+  --color-accent-hover:  #B8941F;   /* Gold dark */
+
+  /* Semantic Colors */
+  --color-danger:  #DC2626;   /* Red - errors, CTA gradient end */
+  --color-success: #10B981;   /* Green - confirmations, wins */
+
+  /* Backgrounds */
+  --color-bg-main:    #0A0A0F;   /* Deepest black */
+  --color-bg-surface: #15151E;   /* Cards, header, contact */
+  --color-bg-card:    #1C1C2A;   /* Inputs, inner panels */
+
+  /* Text */
+  --color-text-main:   #F8F8F8;   /* Headings, body */
+  --color-text-muted:  #9CA3AF;   /* Labels, descriptions */
+
+  /* Special Surfaces */
+  --color-reel-bg: #FFFFFF;   /* Slot machine rows */
+  --color-footer:  #050508;   /* Footer background */
+}

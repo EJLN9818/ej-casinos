@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage your EJ Casinos profile, wallet, and deposits.">
+    <title>Profile & Wallet | EJ Casinos</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/profile.css">
+
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+    <div id="credits-placeholder"></div>
+
+    <main class="container page-profile">
+        <h1>Account & Wallet</h1>
+
+        <div id="auth-guest-view" class="auth-grid">
+            <section class="auth-card" aria-labelledby="login-heading">
+                <h2 id="login-heading">Login</h2>
+                <form id="login-form" novalidate>
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" pattern="[^\s@]+@[^\s@]+\.[^\s@]+"
+                            placeholder="player@example.com" autocomplete="email" required>
+                        <span id="login-email-error" class="error-msg">Enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" name="password" minlength="6" placeholder="••••••"
+                            autocomplete="current-password" required>
+                        <span id="login-password-error" class="error-msg">Password must be at least 6 characters.</span>
+                    </div>
+                    <button type="submit" class="btn-primary">Sign In</button>
+                </form>
+                <div id="login-success" class="success-msg" role="status"></div>
+            </section>
+
+            <section class="auth-card" aria-labelledby="register-heading">
+                <h2 id="register-heading">Create Account</h2>
+                <form id="register-form" novalidate>
+                    <div class="form-group">
+                        <label for="reg-username">Username</label>
+                        <input type="text" id="reg-username" name="username" minlength="3" maxlength="20"
+                            pattern="[a-zA-Z0-9_]+" placeholder="PlayerOne" autocomplete="username" required>
+                        <span id="reg-username-error" class="error-msg">3–20 characters. Letters, numbers, underscores
+                            only. No spaces.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email</label>
+                        <input type="email" id="reg-email" name="email" pattern="[^\s@]+@[^\s@]+\.[^\s@]+"
+                            placeholder="player@example.com" autocomplete="email" required>
+                        <span id="reg-email-error" class="error-msg">Enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-phone">Phone</label>
+                        <input type="tel" id="reg-phone" name="phone" pattern="[0-9]{10,15}" placeholder="0412345678"
+                            autocomplete="tel" required>
+                        <span id="reg-phone-error" class="error-msg">Enter 10–15 digits only. No spaces or
+                            symbols.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" name="password" minlength="6" placeholder="••••••"
+                            autocomplete="new-password" required>
+                        <span id="reg-password-error" class="error-msg">Minimum 6 characters.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-confirm">Confirm Password</label>
+                        <input type="password" id="reg-confirm" name="confirm" minlength="6" placeholder="••••••"
+                            autocomplete="new-password" required>
+                        <span id="reg-confirm-error" class="error-msg">Passwords do not match.</span>
+                    </div>
+                    <button type="submit" class="btn-primary">Register</button>
+                </form>
+                <div id="register-success" class="success-msg" role="status"></div>
+            </section>
+        </div>
+
+        <div id="auth-user-view" class="profile-grid hidden">
+            <section class="profile-card" aria-labelledby="profile-heading">
+                <h2 id="profile-heading">Player Profile</h2>
+                <dl class="profile-details">
+                    <dt>Username</dt>
+                    <dd id="profile-username">—</dd>
+                    <dt>Email</dt>
+                    <dd id="profile-email">—</dd>
+                    <dt>Phone</dt>
+                    <dd id="profile-phone">—</dd>
+                </dl>
+                <button id="logout-btn" class="btn-secondary" type="button">Log Out</button>
+            </section>
+
+            <section class="wallet-card" aria-labelledby="wallet-heading">
+                <h2 id="wallet-heading">Wallet</h2>
+                <p class="wallet-balance">Current Balance: <strong id="wallet-balance">0</strong> Credits</p>
+
+                <form id="deposit-form" novalidate>
+                    <div class="form-group">
+                        <label for="deposit-amount">Deposit Amount (10 – 1000, multiples of 10)</label>
+                        <input type="number" id="deposit-amount" name="amount" min="10" max="1000" step="10"
+                            placeholder="50" required>
+                        <span id="deposit-error" class="error-msg">Enter a multiple of 10 between 10 and 1000.</span>
+                    </div>
+                    <button type="submit" class="btn-primary">Add Credits</button>
+                </form>
+                <div id="deposit-success" class="success-msg" role="status"></div>
+            </section>
+        </div>
+    </main>
+
+    <div id="contact-placeholder"></div>
+    <div id="footer-placeholder"></div>
+
+    <script src="js/brand.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+
+</html>

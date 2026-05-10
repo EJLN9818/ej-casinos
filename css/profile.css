@@ -1,0 +1,68 @@
+/* =========================================
+   PROFILE & AUTH STYLES
+   =========================================
+*/
+
+.page-profile h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Guest view: Login + Register */
+.auth-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Authenticated view: Profile + Wallet */
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Cards */
+.auth-card,
+.profile-card,
+.wallet-card {
+    background: var(--bg-surface);
+    border: 1px solid rgba(124, 58, 237, 0.2);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+}
+
+/* Profile details list */
+.profile-details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.profile-details dt {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.profile-details dd {
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+/* Wallet */
+.wallet-balance {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+}
+
+/* Responsive: stack on mobile */
+@media (max-width: 768px) {
+
+    .auth-grid,
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
